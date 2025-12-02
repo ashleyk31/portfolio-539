@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" >
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+    <title>Bluebike Popularity Analysis | Ashley Kang</title>
+    <!-- <link rel="stylesheet" href="css/html5reset.css"> -->
+    <link rel="stylesheet" href="css/style.css" >
+    <link rel="icon" href="assets/favicon.ico" >
+    <link rel="stylesheet" href="css/style_hover.css" >
+  </head>
+  <body>
+    <div class="off-screen">
+      <button
+        type="button"
+        class="button btn-primary"
+        onclick="window.location.href='work.html'"
+      >
+        work
+      </button>
+      <button
+        type="button"
+        class="button btn-primary"
+        onclick="window.location.href='classes.html'"
+      >
+        classes
+      </button>
+      <button
+        type="button"
+        class="button btn-primary"
+        onclick="window.location.href='art.html'"
+      >
+        art
+      </button>
+      <button
+        type="button"
+        class="button btn-primary"
+        onclick="window.location.href='aboutme.html'"
+      >
+        about me
+      </button>
+    </div>
+
+    <nav>
+        <a href="index.html" class="logo-link">
+            <img src="assets/favicon.png" alt="Home" class="nav-logo logo">
+        </a>
+        <img id="menu-toggle" src="assets/view.png" alt="view menu" class="nav-logo sun">
+        <!-- <img id="menu-toggle" src="assets/hide.png" alt="view menu" class="nav-logo sun"> -->
+        <div class="sidebar" id="sidebar">
+            <p><a href="work.html">work</a></p>
+            <p><a href="graphic.html">2025&nbsp;&nbsp;&nbsp;interactive 3D design</a></p>
+            <p><a href="bluebikes.html" class="current-page">2025&nbsp;&nbsp;&nbsp;capstone project</a></p>
+            <p><a href="personalization_factors.html">2024&nbsp;&nbsp;&nbsp;tiktok personalization</a></p>
+            <p><a href="virality.html">2024&nbsp;&nbsp;&nbsp;tiktok virality analysis</a></p>
+            <p><a href="cardia.html">2024&nbsp;&nbsp;&nbsp;cardia cancer data</a></p>
+            <p><a href="women_carbon_emission.html">2023&nbsp;&nbsp;&nbsp;women & carbon emissions</a></p>
+            <br>
+            <p><a href="art.html">art</a></p>
+            <p><a href="digital.html">2024&nbsp;&nbsp;&nbsp;digital art</a></p>
+            <p><a href="culture.html">2021&nbsp;&nbsp;&nbsp;culture</a></p>
+            <p><a href="identity.html">2020&nbsp;&nbsp;&nbsp;struggle for identity</a></p>
+            <p><a href="hands.html">2020&nbsp;&nbsp;&nbsp;hands</a></p>
+            
+            <br>
+            <p><a href="classes.html">classes</a></p>
+            <p><a href="aboutme.html">about</a></p>
+        </div>
+        <div class="ham-menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <main class="work-page grid-view-main">
+      <h1>Senior Data Science Capstone Project</h1>
+      <div class="work-desc">
+        <div>
+          <h2>[ TIMELINE ]</h2>
+          <p>January 2025 - May 2025</p>
+        </div>
+
+        <div>
+          <h2>[ TOOLS ]</h2>
+          <p>R</p>
+          <p>tidyverse</p>
+          <p>geosphere</p>
+          <p>ggplot</p>
+          <p>dplyr</p>
+        </div>
+
+        <div>
+          <h2>[ STORY ]</h2>
+          <p>
+            I analyzed 2020–2024 Bluebikes ridership data to uncover the factors
+            driving station popularity across Metro Boston. This project
+            successfully integrated spatial, demographic, and environmental
+            datasets to build a predictive model with interaction
+            effects, demonstrating that geographic placement near urban centers is
+            the strongest predictor of usage. My role spanned the full analytical
+            pipeline: data cleaning, exploratory analysis, model selection using
+            AIC/BIC criteria, and assumption validation. This case study
+            highlights the statistical methods and visualization techniques I
+            employed to deliver clear, data-backed recommendations.
+          </p>
+        </div>
+      </div>
+      <div>
+        <a
+          href="https://github.com/ashleyk31/DS340H_Kang_Ashley"
+          target="_blank"
+          >Link to Repository</a
+        >
+      </div>
+      <div>
+        <h3>Electronic Poster</h3>
+        <img src="art/poster.jpg" alt="poster of the capstone project" >
+      </div>
+        
+        <h3>Introduction</h3>
+        <p>
+            Bluebikes is a public transportation system in the Metro Boston area
+            with over 4,500 bikes distributed across more than 480 stations. This
+            research investigates how station characteristics and demographic
+            factors contribute to usage patterns, with a focus on the popularity of
+            Bluebike stations in Massachusetts during the summer months. The
+            Bluebike datasets from 2020–2024 were cleaned, analyzed, and visualized
+            as part of this project.
+        </p>
+        <h3>Description of Additional Datasets</h3>
+        <p>
+            There were several additional datasets that I included in this project
+            besides the original Bluebikes dataset, which was required for this
+            analysis. One of the additions is the institution dataset, which
+            contains information about institutions, including their names,
+            latitudes, and longitudes. I included this dataset with the hypothesis
+            that the number of institutions within a certain distance from a station
+            might influence that station’s popularity compared to stations that are
+            not near an institution. Another dataset I included was the
+            MBTA_NODE.shp dataset, a spatial dataset of the MBTA (Massachusetts Bay
+            Transportation Authority) subway stations in the Greater Boston Area. It
+            includes details such as station name, latitude, longitude, line, and
+            route. Similar to the institution hypothesis, I hypothesized that the
+            presence of a nearby MBTA station might affect a Bluebikes station’s
+            popularity. The last additional dataset I included was the weather
+            dataset, which contains values such as precipitation, humidity, daily
+            high and low temperatures, and snow depth. This dataset was added to
+            explore whether station popularity shows patterns related to specific
+            weather conditions on a given day.
+        </p>
+        <h3>Key Highlights</h3>
+        <p>~8,800 observations × 28 variables</p>
+        
+        <h4>Dataset</h4>
+        <p>
+            Bluebike trips (2020–2024 summer months), station data, MBTA data,
+            institution data, and weather data
+        </p>
+        <h4>Methods</h4>
+        <p>
+            Data cleaning, exploratory data analysis, modeling with AIC/BIC model
+            selection, visualization
+        </p>
+        
+
+        <h3>Methodology</h3>
+        <p>
+            I started the analyses by checking for multicollinearity, which led to
+            the removal of the population variable due to its high VIF score of 53.
+            Next, multiple first-order models were compared using several metrics,
+            including the 10-fold cross-validation. While the non-interactive models
+            showed little variation across metrics, the AIC model with interaction
+            terms performed slightly better, yielding the lowest RMSE, highest R²,
+            and lowest MAE. Outliers were identified using the threshold of 4/n and
+            subsequently removed. The best-performing model, the AIC interaction
+            model with outliers removed, was then checked for assumptions. After
+            applying a Box-Cox transformation, the residual spread became more
+            stable, with clusters reflecting a higher concentration of data points
+            from Boston, Cambridge, and Somerville. Despite this clustering, the
+            residuals were evenly distributed around the zero line across fitted
+            values, which satisfied the constant variance assumption. Finally, a
+            partial F-test was conducted to compare the nested AIC interaction model
+            with the first-order BIC model to evaluate the necessity of interaction
+            terms. The test yielded a partial F-statistic of 41.0832 with a p-value
+            of 0, confirming the significance of the interaction effects.
+        </p>
+        <h3>Results</h3>
+        <p>
+            Based on the observations, the interactive model was identified as the
+            best model for predicting the popularity of Bluebike stations. The
+            results table highlights only the most significant predictors. Notably,
+            both longitude and latitude were found to have positive coefficients,
+            indicating that station location plays a major role in driving usage.
+            These findings suggest that geographic placement, particularly proximity
+            to dense urban centers like Boston, Cambridge, and Somerville, has a
+            strong influence on station popularity.
+        </p>
+    </main>
+    <footer>
+        <p>&#169; Ashley Youna Kang, <span id="year"></span></p>
+        <a href="https://www.linkedin.com/in/-ashleykang/" target="_blank">
+            <img src="./assets/linkedin.png" alt="My LinkedIn profile">
+        </a>
+        <a href="https://www.instagram.com/samweolizi/" target="_blank">
+            <img src="./assets/instagram.png" alt="My Instagram profile">
+        </a>
+    </footer>
+    <script>
+      document.getElementById("year").innerHTML = new Date().getFullYear();
+    </script>
+    <script src="https://code.jquery.com/jquery-latest.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="script/script_hover.js"></script>
+    <script src="script/main.js"></script>
+  </body>
+  
+</html>

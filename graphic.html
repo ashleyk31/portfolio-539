@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" >
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+    <title>Interactive 3D Scene | Ashley Kang</title>
+    <!-- <link rel="stylesheet" href="css/html5reset.css"> -->
+    <link rel="stylesheet" href="css/style.css" >
+    <link rel="icon" href="assets/favicon.ico" >
+    <link rel="stylesheet" href="css/style_hover.css" >
+  </head>
+  <body>
+    <div class="off-screen">
+      <button
+        type="button"
+        class="button btn-primary"
+        onclick="window.location.href='work.html'"
+      >
+        work
+      </button>
+      <button
+        type="button"
+        class="button btn-primary"
+        onclick="window.location.href='classes.html'"
+      >
+        classes
+      </button>
+      <button
+        type="button"
+        class="button btn-primary"
+        onclick="window.location.href='art.html'"
+      >
+        art
+      </button>
+      <button
+        type="button"
+        class="button btn-primary"
+        onclick="window.location.href='aboutme.html'"
+      >
+        about me
+      </button>
+    </div>
+
+    <nav>
+        <a href="index.html" class="logo-link">
+            <img src="assets/favicon.png" alt="Home" class="nav-logo logo">
+        </a>
+        <img id="menu-toggle" src="assets/view.png" alt="view menu" class="nav-logo sun">
+        <!-- <img id="menu-toggle" src="assets/hide.png" alt="view menu" class="nav-logo sun"> -->
+        <div class="sidebar" id="sidebar">
+            <p><a href="work.html">work</a></p>
+            <p><a href="graphic.html" class="current-page">2025&nbsp;&nbsp;&nbsp;interactive 3D design</a></p>
+            <p><a href="bluebikes.html">2025&nbsp;&nbsp;&nbsp;capstone project</a></p>
+            <p><a href="personalization_factors.html">2024&nbsp;&nbsp;&nbsp;tiktok personalization</a></p>
+            <p><a href="virality.html">2024&nbsp;&nbsp;&nbsp;tiktok virality analysis</a></p>
+            <p><a href="cardia.html">2024&nbsp;&nbsp;&nbsp;cardia cancer data</a></p>
+            <p><a href="women_carbon_emission.html">2023&nbsp;&nbsp;&nbsp;women & carbon emissions</a></p>
+            <br>
+            <p><a href="art.html">art</a></p>
+            <p><a href="digital.html">2024&nbsp;&nbsp;&nbsp;digital art</a></p>
+            <p><a href="culture.html">2021&nbsp;&nbsp;&nbsp;culture</a></p>
+            <p><a href="identity.html">2020&nbsp;&nbsp;&nbsp;struggle for identity</a></p>
+            <p><a href="hands.html">2020&nbsp;&nbsp;&nbsp;hands</a></p>
+            <br>
+            <p><a href="classes.html">classes</a></p>
+            <p><a href="aboutme.html">about</a></p>
+        </div>
+        <div class="ham-menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <main class="work-page grid-view-main">
+      <h1>[computer graphics] Interactive 3D Scene</h1>
+      <div class="work-desc">
+        <div>
+          <h2>[ TIMELINE ]</h2>
+          <p>January 2025 - May 2025</p>
+        </div>
+
+        <div>
+          <h2>[ TOOLS ]</h2>
+          <p>Three.js</p>
+          <p>JavaScript</p>
+          <p>WebGL</p>
+        </div>
+
+        <div>
+          <h2>[ STORY ]</h2>
+          <p>
+              I developed an interactive 3D recreation of the video game Crossy Road using Three.js,
+              exploring dynamic camera perspectives and real-time scene controls. This
+              project successfully reimagines a top-down mobile game from multiple
+              viewpoints, creating an immersive experience that highlights technical
+              skill in 3D graphics programming and spatial design. My role as
+              Developer and Engineer focused on scene composition, texture mapping,
+              and interactive controls. This case study emphasizes the creative
+              decisions and technical implementations I led from concept to final
+              render.
+          </p>
+        </div>
+      </div>
+      <div>
+          <a href="cs307-project/main.html" id="distinct-link">Link to Scene</a>
+          <p>( Desktop view is recommended for the scene! )</p>
+      </div>
+      <div>
+        <h3>Introduction</h3>
+        <p>
+          This project aimed to showcase Three.js skills by creating a creative
+          custom scene from scratch.
+        </p>
+      </div>
+      <h3>Inspiration Images</h3>
+      <div class="work-images">
+        <figure>
+          <img src="art/inspo.jpg" alt="inspiration image 1">
+          <figcaption>
+              Inspiration 1: This is an image I visioned for my scene.
+          </figcaption>
+        </figure>
+
+        <figure>
+          <img src="art/inspo2.jpg" alt="inspiration image 2">
+          <figcaption>
+              Inspiration 2: Since this game only looks down from the sky, I wanted to
+              discover new angles.
+          </figcaption>
+        </figure>
+        </div>
+        <div>
+          <h3>Scene Details</h3>
+          <p>
+            In this project, you can view four different camera angles of the crossy
+            road scene and also start, stop, and reset the cars.
+          </p>
+        </div>
+        <div class="work-images">
+        <figure>
+          <img src="art/pov1.png" alt="view when key 1 is pressed" >
+          <figcaption>
+              Main angle of the scene. You can view this scene when the number key
+              <code>1</code> is pressed.
+          </figcaption>
+        </figure>
+
+        <figure>
+          <img src="art/pov2.png" alt="view when key 2 is pressed" >
+          <figcaption>
+              Top view of the scene. You can see the wood texture for the logs in the
+              river and the transparent water. This camera angle can be viewed when
+              the number key <code>2</code> is pressed.
+          </figcaption>
+        </figure>
+
+        <figure>
+          <img src="art/pov3.png" alt="view when key 3 is pressed" >
+          <figcaption>
+              Point of view from the chicken. The rocks and the trunk of the trees are
+              also textured. This camera angle can be viewed when the number key
+              <code>3</code> is pressed.
+          </figcaption>
+        </figure>
+
+        <figure>
+          <img src="art/pov4.png" alt="view when key 4 is pressed" >
+          <figcaption>Other side of the scene. The coin is spotlighted.</figcaption>
+        </figure>
+      </div>
+    </main>
+    <footer>
+        <p>&#169; Ashley Youna Kang, <span id="year"></span></p>
+        <a href="https://www.linkedin.com/in/-ashleykang/" target="_blank">
+            <img src="./assets/linkedin.png" alt="My LinkedIn profile">
+        </a>
+        <a href="https://www.instagram.com/samweolizi/" target="_blank">
+            <img src="./assets/instagram.png" alt="My Instagram profile">
+        </a>
+    </footer>
+    <script>
+      document.getElementById("year").innerHTML = new Date().getFullYear();
+    </script>
+    <script src="https://code.jquery.com/jquery-latest.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="script/script_hover.js"></script>
+    <script src="script/main.js"></script>
+  </body>
+  
+</html>
